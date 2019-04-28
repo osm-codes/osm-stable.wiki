@@ -8,3 +8,5 @@ Finalizar migração do Github/OSMBrasil:
 * [stable](https://github.com/OSMBrasil/stable): será readaptado para o contexto OSM-Codes, e desligado do OSMBrasil.
 
 * [CRP](https://github.com/OSMBrasil/CRP): avisar que pode ser povoado, não existem restrições legais. Continuaria como projeto OSMBrasil e poderia vir a alimentar identificadores de rua e conversões de endereço tradicional para códigos CLP.
+
+* [simple-osmWd2csv](https://github.com/OSMBrasil/simple-osmWd2csv): ficar só com o mais simples (ex. grep) para auditoria de importação. 
